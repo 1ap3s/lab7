@@ -137,10 +137,15 @@
   <ItemGroup>
     <ClCompile Include="WeatherService.cpp" />
     <ClCompile Include="Weather.cpp" />
+    <ClCompile Include="XmlService.cpp" />
+    <ClCompile Include="pugixml.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Weather.h" />
     <ClInclude Include="Service.h" />
+    <ClInclude Include="XmlService.h" />
+    <ClInclude Include="pugixml.hpp" />
+    <ClInclude Include="pugiconfig.hpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
 </Project>
