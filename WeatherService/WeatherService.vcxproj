@@ -145,5 +145,8 @@
     <ClInclude Include="JsonService.h" />
     <ClInclude Include="json.hpp" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="weather.json" />
+  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
 </Project>
