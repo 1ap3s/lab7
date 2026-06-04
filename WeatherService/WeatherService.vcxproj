@@ -138,15 +138,21 @@
     <ClCompile Include="WeatherService.cpp" />
     <ClCompile Include="Weather.cpp" />
     <ClCompile Include="JsonService.cpp" />
+    <ClCompile Include="XmlService.cpp" />
+    <ClCompile Include="pugixml.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Weather.h" />
     <ClInclude Include="Service.h" />
     <ClInclude Include="JsonService.h" />
     <ClInclude Include="json.hpp" />
+    <ClInclude Include="XmlService.h" />
+    <ClInclude Include="pugixml.hpp" />
+    <ClInclude Include="pugiconfig.hpp" />
   </ItemGroup>
   <ItemGroup>
     <None Include="weather.json" />
+    <None Include="weather.xml" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
 </Project>
