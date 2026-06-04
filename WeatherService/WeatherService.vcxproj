@@ -147,5 +147,8 @@
     <ClInclude Include="pugixml.hpp" />
     <ClInclude Include="pugiconfig.hpp" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="weather.xml" />
+  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
 </Project>
